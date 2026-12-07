@@ -57,21 +57,12 @@ const toggleSettingPanel = () => {
 }
 
 .base-btn {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  // background-color: #f0f0f0;
+  width: 36px;
+  height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-  transition: all 0.3s ease;
-
-  // &:hover {
-  //   background-color: #e0e0e0;
-  //   transform: scale(1.05);
-  // }
 }
 
 .setting-icon {
@@ -79,29 +70,23 @@ const toggleSettingPanel = () => {
 }
 
 .float-btns-panel-wrap {
-  /* 关键修改：从 fixed 改为 absolute */
   position: absolute;
-
-  /* 相对于父容器 .float-buttons 定位 */
-  /* 假设你想让面板出现在按钮的左侧 */
-  right: 50px;
+  right: 45px;
   top: 50%;
-  transform: translateY(-50%) translateX(20%); // 默认隐藏在右侧偏移处
+  transform: translateY(-50%) translateX(20%);
 
   padding: 0 10px;
   display: flex;
   align-items: center;
   background-color: #fff;
-  border-radius: 8px;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  border: 1px solid #e8e8e8;
   opacity: 0;
   transition: all 0.3s ease;
   overflow: hidden;
-  height: 40px;
-  white-space: nowrap; // 防止内容换行
+  height: 36px;
+  white-space: nowrap;
 
   &.show {
-    /* 展开时的状态 */
     transform: translateY(-50%) translateX(0);
     opacity: 1;
   }

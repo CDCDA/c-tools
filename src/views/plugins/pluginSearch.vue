@@ -188,13 +188,11 @@ onActivated(() => {
   .plugin-item {
     width: 86px;
     height: 86px;
-    border-radius: 9px;
     margin: 0;
     display: flex;
     align-items: center;
     flex-direction: column;
     justify-content: center;
-    transition: all 0.3s linear;
     cursor: pointer;
 
     .svg-icon {

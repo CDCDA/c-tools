@@ -52,8 +52,7 @@ function initLoginDialog() {
   padding: 20px;
 }
 .account-manage-user {
-  border-radius: 4px;
-  background: linear-gradient(90deg, #d6d6d6 0%, #b7b7b7 100%);
+  background: #f5f5f5;
   width: calc(100% - 40px);
   padding: 10px 20px;
 

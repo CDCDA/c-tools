@@ -344,21 +344,12 @@ defineExpose({
 
 <style scoped lang="scss">
 .base-btn {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  // background-color: #f0f0f0;
+  width: 36px;
+  height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-  transition: all 0.3s ease;
-
-  // &:hover {
-  //   background-color: #e0e0e0;
-  //   transform: scale(1.05);
-  // }
 }
 
 .plus-icon {
@@ -442,11 +433,9 @@ defineExpose({
 }
 
 .c-list-item {
-  border-radius: 6px;
-
-  border: 2px solid #ebebeb;
+  border: 1px solid #ebebeb;
   cursor: pointer;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
   width: calc(100% - 14px);
   padding: 5px;
   display: flex;

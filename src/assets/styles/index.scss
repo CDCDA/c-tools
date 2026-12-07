@@ -1,13 +1,9 @@
 //公共应用样式
 .page-main {
-  background-color: #f5f5f5;
-  padding: 0px 15px 15px 15px;
-  height: calc(100% - 15px);
-  background: transparent;
+  height: 100%;
   display: flex;
   justify-content: start;
   flex-direction: column;
-  // box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 .el-button {
@@ -46,23 +42,13 @@
   padding: 15px 15px 0 15px;
 }
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-::-webkit-scrollbar-track {
-  // background: #f1f1f1; /* 浅灰色轨道 */
-  border-radius: 5px;
+  width: 6px;
+  height: 6px;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #ebebeb !important;
-  border-radius: 10px;
-  transition: background 0.3s ease-in-out;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2); /* 添加一点阴影 */
+  background: #d0d0d0 !important;
+  border-radius: 3px;
 }
 
 .el-notification {
@@ -102,8 +88,6 @@
 }
 
 .el-table {
-  border-radius: 4px;
-  border: 1px solid #ebebeb !important;
   .el-table__cell {
     padding: 3px 0 !important;
   }
@@ -200,9 +184,8 @@
 }
 
 .part-container {
-  width: calc(100%);
+  width: 100%;
   height: calc(100% - 0px);
-  background: white;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -214,9 +197,6 @@
     width: calc(100% - 2px);
     padding: 0px;
     height: 30px;
-    border-radius: 4px 4px 0 0;
-    border: 1px solid #ebebeb;
-    border-bottom: none;
     overflow: hidden;
     span {
       display: flex;
@@ -258,15 +238,9 @@
   }
   .part-main {
     flex: 1;
-    .code-editor-wrapper {
-      border: 1px solid #ebebeb;
-    }
   }
   .part-footer {
     height: 30px;
-    border-radius: 0 0 4px 4px;
-    border: 1px solid #ebebeb;
-    border-top: none;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -353,17 +327,15 @@
   justify-content: center;
   align-items: center;
   padding: 4px;
-  border-radius: 4px;
   overflow: hidden;
   margin: 0px 5px;
   cursor: pointer;
   outline: none !important;
   color: #666666;
   &:hover {
-    background: #ccc;
-    color: white !important;
+    color: var(--el-color-primary) !important;
     .svg-icon {
-      color: white !important;
+      color: var(--el-color-primary) !important;
     }
   }
   &.is-active {
@@ -438,83 +410,13 @@
   .btn-prev,
   .btn-next {
     background: transparent !important;
-    border: 1px solid white;
     i {
       font-size: 0.8rem;
     }
   }
   .is-active.number {
     background: #5c5c5c !important;
-    backdrop-filter: blur(20px) !important;
   }
 }
 
-// .manage-main {
-//   width: calc(100% - 22px);
-//   height: calc(100% - 20px);
-//   margin: 10px;
-//   position: relative;
-//   display: flex;
-//   flex-direction: column;
-//   justify-content: start;
-//   .manage-search-form {
-//     display: flex;
-//     justify-content: space-between;
-//     padding: 0 15px;
-//     .el-form-item {
-//       margin-bottom: 10px;
-//       margin-top: 10px;
-//       margin-right: 15px;
-//       .el-form-item__label-wrap {
-//         margin-left: 0 !important;
-//       }
-//     }
-//     .search-form-left {
-//       display: flex;
-//       flex: 1;
-//       justify-content: start;
-//       align-items: center;
-//     }
-//     background: white;
-//     border-radius: 6px;
-//     box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
-//     margin-bottom: 10px;
-//   }
-//   .manage-table-wrap {
-//     background: white;
-//     border-radius: 6px;
-//     flex: 1;
-//     box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
-//     margin-bottom: 10px;
-//     width: calc(100% - 30px);
-//     height: calc(100% - 160px);
-//     padding: 15px;
-//     .manage-table {
-//       height: calc(100% - 47px);
-//       width: 100%;
-//     }
-//     .el-table__body {
-//       border-bottom: 1px solid #dcdcdc;
-//     }
-//     // .cell {
-//     //   display: flex;
-//     //   align-items: center;
-//     //   justify-content: center;
-//     // }
-//     .el-image {
-//       border-radius: 4px;
-//       width: calc(100% - 4px);
-//       aspect-ratio: 5 / 3;
-//       box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
-//       border-radius: 4px;
-//       margin: 2px;
-//     }
-//   }
-//   .manage-pagination {
-//     background: white;
-//     border-radius: 6px;
-//     box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
-//     width: calc(100% - 30px);
-//     padding: 0 15px;
-//   }
-// }
+

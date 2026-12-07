@@ -34,7 +34,6 @@ function handleClick() {
   z-index: 999;
 
   user-select: none;
-  border-bottom: 1px solid #ebebeb;
 
   .manage-bar-left {
     height: 100%;

@@ -26,14 +26,12 @@ import ManageBar from "./components/manageBar.vue";
 .manage-container {
   width: 100vw;
   height: 100vh;
-  background: white;
   position: absolute;
   font-family: "shark";
 
   .manage-main {
     height: 100%;
     width: inherit;
-    background: white;
     width: 100%;
     display: flex;
   }
@@ -46,13 +44,11 @@ import ManageBar from "./components/manageBar.vue";
 
     .essay-manage-editor {
       width: calc(100% - 60px);
-      box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
       min-height: calc(100% - 60px);
     }
 
     .blog-manage-editor {
       width: calc(100% - 60px);
-      box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
     }
   }
 }

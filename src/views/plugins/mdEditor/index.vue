@@ -181,9 +181,32 @@ async function loadLocalData() {
   Object.assign(draftList.value, localDraftList);
 }
 
-const onUploadImg = (file: File) => {
-  console.log(file);
-};
+async function onUploadImg(files: any, callback: any) {
+  const res = await Promise.all(
+    files.map((file: any) => {
+      return new Promise((rev, rej) => {
+        const form = new FormData();
+        form.append('file', file);
+        form.append('path', 'blogMaterial');
+        axios
+          .post(
+            ` ${process.env.NODE_ENV === 'development' ? '/dev-api' : '/prod-api'}/files`,
+            form,
+            {
+              headers: {
+                'Content-Type': 'multipart/form-data',
+                Authorization: userStore.token
+              }
+            }
+          )
+          .then(res => rev(res))
+          .catch(error => rej(error));
+      });
+    })
+  );
+  console.log(res);
+  callback(res.map(item => item.data.data));
+}
 
 // 生命周期钩子
 onMounted(() => {
@@ -202,14 +225,13 @@ defineExpose({
 </script>
 <style lang="scss" scoped>
 .md-editor-main {
-  height: calc(100% - 20px);
+  height: calc(100% - 10px);
   position: relative;
   background: transparent;
-  padding: 10px;
+  padding: 0 10px 10px 10px;
 
   .markdown-editor {
     height: 100%;
-    border-radius: 4px;
   }
 }
 
@@ -227,21 +249,12 @@ defineExpose({
 }
 
 .setting-btn {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  // background-color: #f0f0f0;
+  width: 36px;
+  height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-  transition: all 0.3s ease;
-
-  // &:hover {
-  //   background-color: #e0e0e0;
-  //   transform: scale(1.05);
-  // }
 }
 
 .setting-icon {
@@ -256,15 +269,12 @@ defineExpose({
   display: flex;
   align-items: center;
   background-color: #fff;
-  border-radius: 6px;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
-  /* padding: 8px; */
-  /* margin-right: 10px; */
+  border: 1px solid #e8e8e8;
   transform: translateX(100%);
   opacity: 0;
   transition: all 0.3s ease;
   overflow: hidden;
-  height: 40px;
+  height: 36px;
 
   &.show {
     transform: translateX(0);
@@ -275,17 +285,9 @@ defineExpose({
 .setting-panel-btn {
   padding: 4px 10px;
   border: none;
-  border-radius: 8px;
   margin: 0 4px;
   cursor: pointer;
   font-size: 14px;
-  transition: all 0.2s ease;
-
-  &:hover,
-  &:active {
-    transform: translateY(-1px);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-  }
 }
 
 .draft-btn {

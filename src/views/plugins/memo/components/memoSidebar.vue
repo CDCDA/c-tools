@@ -128,19 +128,13 @@ const emit = defineEmits([
     }
 
     :deep(.el-menu-item) {
-      height: 40px;
-      border-radius: 6px;
-
-      margin: 4px 0;
+      height: 36px;
+      margin: 2px 0;
 
       &.is-active,
       &:hover {
         background-color: rgba(0, 150, 140, 0.1);
       }
-
-      // &:active {
-      //   background-color: var(--el-color-primary);
-      // }
     }
   }
 

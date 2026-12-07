@@ -184,7 +184,6 @@ onMounted(async () => {
     flex: 1;
     height: 100%;
     border: 1px solid #ebebeb;
-    border-radius: 4px;
     font-size: 14px;
     color: #333;
     background: white;

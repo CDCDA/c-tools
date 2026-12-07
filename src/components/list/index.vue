@@ -110,32 +110,20 @@ defineExpose({
   position: relative;
 
   .c-list-item {
-    border-radius: 6px;
-    background: white;
     cursor: pointer;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
     padding: 8px;
     display: flex;
     flex-direction: column;
     justify-content: start;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.02);
     position: relative;
 
-    &:hover,
-    &.active {
-      // background-color: rgba(0, 150, 140, 0.1);
+    &:hover {
+      background: #f8f9fa;
     }
 
-    &.active::before,
-    &:hover::before {
-      content: "";
-      position: absolute;
-      top: 0px;
-      left: 0px;
-      right: 0px;
-      bottom: 0px;
-      border-radius: 6px;
-      border: 2px solid var(--el-color-primary);
+    &.active {
+      background: #f0f5f4;
     }
   }
 
@@ -143,29 +131,13 @@ defineExpose({
     margin-bottom: 0;
   }
 
-  // 批量删除按钮
   .svg-btn {
     position: fixed;
     bottom: 10%;
     right: 20px;
-    background: #ccc !important;
+    background: #999 !important;
     color: white !important;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    animation: slideInFromRight 0.3s ease-out forwards;
     z-index: 10;
-  }
-
-  // 从右到左移入动画
-  @keyframes slideInFromRight {
-    from {
-      transform: translateX(100%);
-      opacity: 0;
-    }
-
-    to {
-      transform: translateX(0);
-      opacity: 1;
-    }
   }
 }
 </style>

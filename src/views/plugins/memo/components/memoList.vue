@@ -110,10 +110,7 @@ defineExpose({
 
       .memo-list-item {
         max-height: 220px;
-        border-radius: 6px;
-        // border: 2px solid #EBEBEB;
         cursor: pointer;
-        // margin-bottom: 10px;
         width: calc(100% - 5px);
         padding: 5px;
         display: flex;

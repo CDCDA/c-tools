@@ -89,7 +89,6 @@ onUnmounted(() => {
 
 <style lang="scss" scoped>
 .code-editor {
-  border-radius: 4px;
   height: calc(100%);
 
   :deep(.el-checkbox__label) {

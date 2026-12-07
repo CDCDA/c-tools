@@ -247,17 +247,7 @@ onMounted(() => {
     margin-bottom: 20px;
 
     .el-collapse {
-      // border: 1px solid #ebeef5;
-      border-radius: 4px;
-      overflow: hidden;
-
       .el-collapse-item {
-        // border-bottom: 1px solid #ebeef5;
-
-        &:last-child {
-          border-bottom: none;
-        }
-
         .el-collapse-item__header {
           background-color: #f5f7fa;
           font-weight: 500;

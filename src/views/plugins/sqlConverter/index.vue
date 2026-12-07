@@ -206,7 +206,6 @@ const copyResult = async () => {
   .el-textarea__inner {
     border: none;
     outline: none;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.02);
 
     min-height: 150px !important;
   }
@@ -228,9 +227,5 @@ const copyResult = async () => {
 
 }
 
-.sql-output {
-  border-radius: 4px;
-  //padding: 10px;
-  //box-shadow: 0 0 0 1px #dcdfe6 inset;
-}
+
 </style>

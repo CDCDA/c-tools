@@ -565,14 +565,9 @@ defineExpose({
   height: calc(100% - 10px);
   width: calc(100% - 2px);
   overflow: hidden;
-  // border: 1px solid #EBEBEB;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.02);
-  background: white;
-  border-radius: 4px;
   display: flex;
   flex-direction: column;
   min-height: 0;
-  padding: 8px 0px 0px 0px;
 
   // 空态显示
   .empty-state {

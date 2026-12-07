@@ -109,7 +109,6 @@ onMounted(() => {
 
   .active {
     background: #eaedef;
-    border-radius: 4px;
 
     &::before {
       content: "";
@@ -117,10 +116,9 @@ onMounted(() => {
       top: 50%;
       left: 0;
       transform: translateY(-50%);
-      width: 4px;
+      width: 3px;
       height: 100%;
       background-color: var(--el-color-primary);
-      border-radius: 2px;
     }
   }
 
